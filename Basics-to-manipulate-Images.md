@@ -1,6 +1,5 @@
 
 <h3>Basics Types</h3>
-
     typedef struct structure2{
         char *path;
         int l;
@@ -80,4 +79,5 @@ int main(){
 }
 </pre>
 
-Ce programme produit : 
+Ce programme produit :
+![](https://rlkbdw.bn.files.1drv.com/y4mxRLVw4LV4XTQQtpIaRtXLRx40pX8rcrYUc08cXhUmn3q-0GWPGfvt_1znl56yUkP-EGo-jqP1v7Zzs-NkA7iydPOw-1jYHelXjOcVpGM2GaKPsfk8-BR4hEhUZwBIB5JNxX-ZyVezpVobyPFOY9_BDgocGMkiasHwhRD3nvpktl_TffXMuNkI289xTyDcSmgv8W70oH9uPh8BtEPQR8tDw)
